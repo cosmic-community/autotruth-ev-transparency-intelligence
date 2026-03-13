@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-brand: 160 100% 45%;
+    --color-cyber: 187 92% 42%;
+  }
+
+  body {
+    @apply bg-dark-950 text-white antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand-500/30 text-white;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-dark-900/60 backdrop-blur-xl border border-dark-700/50 rounded-2xl;
+  }
+
+  .glass-card-hover {
+    @apply glass-card transition-all duration-300 hover:border-brand-500/30 hover:shadow-lg hover:shadow-brand-500/5;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-brand-400 to-cyber-400 bg-clip-text text-transparent;
+  }
+
+  .score-excellent {
+    @apply text-brand-400;
+  }
+
+  .score-good {
+    @apply text-cyan-400;
+  }
+
+  .score-average {
+    @apply text-yellow-400;
+  }
+
+  .score-poor {
+    @apply text-orange-400;
+  }
+
+  .score-critical {
+    @apply text-red-400;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
